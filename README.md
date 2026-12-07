@@ -2,6 +2,8 @@
 
 一个无需安装、双击即可使用的本地课程笔记小程序。
 
+在线使用：<https://yuanyuanranran.github.io/keji-course-notes/>
+
 ## 使用
 
 直接双击 `index.html`，用任意现代浏览器打开即可。
