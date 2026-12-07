@@ -1,0 +1,17 @@
+{
+  "name": "课记 · 课程笔记",
+  "short_name": "课记",
+  "description": "自动保存的本地课程笔记",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#f5f1e8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
